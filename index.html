@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Stop Career Solutions | Career guidance and admissions, Jaipur</title>
+<meta name="description" content="Career guidance, admission support and Plan B planning.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="#home"><img src="images/logo.png" alt="One Stop Career Solutions"></a>
+  <nav>
+    <a href="#home">Home</a><a href="#services">Services</a><a href="#founder">Founder</a>
+    <a href="#package">5-College Package</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="page" id="home">
+  <div class="hero">
+    <h1>One Stop. Endless Possibilities.</h1>
+    <p>Choose the right course and college, and keep a Plan B ready.</p>
+    <a class="btn" href="#contact">Talk to us</a>
+  </div>
+  <ol class="steps">
+    <li><b>Explore</b>Know your interests and strengths.</li>
+    <li><b>Shortlist</b>Compare courses, colleges and modes.</li>
+    <li><b>Apply</b>Meet requirements and deadlines.</li>
+    <li><b>Plan ahead</b>Build skills and alternatives.</li>
+  </ol>
+  <h2>For students, institutions and associates</h2>
+  <p>One connected ecosystem for education, careers and opportunities.</p>
+</section>
+<section class="page" id="services">
+  <h2>Our services</h2>
+  <div class="grid" id="serviceList"></div>
+  <h2>Course and entrance exam explorer</h2>
+  <label>Choose a stream <select id="stream"></select></label>
+  <div id="result" class="box"></div>
+</section>
+<section class="page" id="founder">
+  <h2>Dr. Shalini Dev</h2>
+  <p class="box">[Founder story and photo to be added by the client.]</p>
+  <h3>Vision</h3>
+  <p>Every student pursues aspirations with clarity, confidence and flexibility.</p>
+  <h3>Mission</h3>
+  <p>Personalised guidance, practical Plan B options and less dependence on
+  a single exam or admission.</p>
+</section>
+<section class="page" id="package">
+  <h2>Smart 5-College Package: ₹2,500</h2>
+  <p>Application assistance worth ₹7,000.</p>
+  <ul>
+    <li>5-in-1 common application form</li>
+    <li>Smart budgeting plan</li>
+    <li>Demo PI preparation</li>
+    <li>Support until degree completion (terms apply)</li>
+    <li>One extra application if none of the five gives an offer,
+      at no extra service charge</li>
+  </ul>
+  <form id="orderForm">
+    <input name="name" placeholder="Student name" required>
+    <input name="phone" placeholder="10 digit mobile" pattern="[6-9][0-9]{9}" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <textarea name="colleges" placeholder="Five colleges and courses" required></textarea>
+    <label class="check"><input type="checkbox" required>
+      I agree to be contacted (parent consent if under 18).</label>
+    <button class="btn">Continue to UPI payment</button>
+  </form>
+  <div id="pay" class="box" hidden>
+    <h3>Scan and pay ₹<span id="amt"></span></h3>
+    <div id="qr"></div>
+    <p>UPI ID: <b id="upi"></b> <button type="button" id="copy">Copy</button></p>
+    <a class="btn" id="upiLink">Pay with UPI app</a>
+    <p>Order ID: <b id="oid"></b></p>
+    <form id="utrForm">
+      <input name="utr" placeholder="12 digit UTR number" pattern="[0-9]{12}" required>
+      <button class="btn">Submit UTR</button>
+    </form>
+  </div>
+  <p class="msg" role="status"></p>
+</section>
+<section class="page" id="contact">
+  <h2>Contact us</h2>
+  <p><a href="tel:+918875550155">+91 88755 50155</a><br>
+  <a href="mailto:info@onestopcareersolutions.in">info@onestopcareersolutions.in</a><br>
+  Instagram: @1stop_careersolutions<br>Bhamasha Technohub, Jhalana, Jaipur</p>
+  <p><a class="btn" id="calendar" target="_blank" rel="noopener">Book a 1-on-1 meeting</a></p>
+  <form id="leadForm">
+    <input name="name" placeholder="Name" required>
+    <input name="phone" placeholder="10 digit mobile" pattern="[6-9][0-9]{9}" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <select name="purpose">
+      <option>Student guidance</option><option>Zoom call: college tie-up</option>
+      <option>Zoom call: company tie-up</option>
+    </select>
+    <textarea name="message" placeholder="Course of interest or preferred time"></textarea>
+    <button class="btn">Send enquiry</button>
+  </form>
+  <p class="msg" role="status"></p>
+</section>
+</main>
+<footer>iStart Rajasthan Reg. No. 3B9DAA55<br>Bhaskar India ID IN-1026-9555NL</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
